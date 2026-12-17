@@ -29,7 +29,9 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
 
       - name: Install Android SDK packages
         run: |
@@ -38,7 +40,7 @@ jobs:
       - name: Install project dependencies
         run: npm ci
 
-      - name: Sync existing Capacitor Android project
+      - name: Sync Capacitor Android project
         run: npx cap sync android
 
       - name: Build debug APK
