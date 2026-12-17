@@ -1,7 +1,7 @@
 
-const CACHE = "al-bunyan-local-v2";
+const CACHE = "al-bunyan-local-v3";
 const FILES = [
-  "./", "./index.html", "./app.js", "./styles.css",
+  "./", "./index.html", "./app.js", "./styles.css", "./data/tracks.json",
   "./quran-map.js", "./quran-map.css",
   "./manifest.webmanifest", "./data/quran-verses.json", "./data/quran-map-index.json"
 ];
