@@ -23,3 +23,52 @@
 .qm-context-verse small,.qm-current small{display:inline-block;color:#527365;margin-left:8px}
 .qm-current{background:#e9f1e8;border:1px solid #b9cdbd}
 @media(min-width:700px){.qm-panel{padding:28px}.qm-launcher{bottom:25px;left:25px}}
+
+/* مستكشف المفردات والعلاقات — إضافات متوافقة مع التنسيقات السابقة */
+.qm-notice {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid var(--qm-border, #7776);
+  border-radius: 12px;
+  line-height: 1.8;
+  font-size: .92rem;
+}
+.qm-topic-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+.qm-topic-item {
+  text-align: right;
+}
+.qm-meta {
+  margin: 7px 2px;
+  opacity: .82;
+  font-size: .86rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.qm-relation {
+  margin: 10px 0;
+  padding: 9px;
+  border: 1px solid var(--qm-border, #7776);
+  border-radius: 12px;
+}
+.qm-shared {
+  margin: 7px 3px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.qm-action {
+  display: block;
+  width: 100%;
+  margin: 9px 0;
+  padding: 11px;
+  border: 1px solid var(--qm-border, #7776);
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+}
+.qm-result, .qm-action, .qm-close, .qm-tab, .qm-launcher {
+  touch-action: manipulation;
+}

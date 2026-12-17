@@ -1,9 +1,9 @@
 
-const CACHE = "al-bunyan-local-v1";
+const CACHE = "al-bunyan-local-v2";
 const FILES = [
   "./", "./index.html", "./app.js", "./styles.css",
   "./quran-map.js", "./quran-map.css",
-  "./manifest.webmanifest", "./data/quran-verses.json"
+  "./manifest.webmanifest", "./data/quran-verses.json", "./data/quran-map-index.json"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
