@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102d28"><meta name="description" content="البنيان: من المرجعية إلى المعرفة والعمل والأثر">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>البنيان | دليل البناء والعمل</title>
+  <link rel="stylesheet" href="quran-map.css">
+</head><body>
+<header class="top"><div class="brand"><div class="mark">ب</div><div><strong>البنيان</strong><small>من المرجعية إلى العمل والأثر</small></div></div><button id="profileBtn" class="ghost">ملفي</button></header>
+<main>
+<section class="hero"><div class="eyebrow">منظومة بناء مترابطة</div><h1>كل معرفة تقود إلى عمل،<br>وكل عمل يُراجع أثره.</h1><p>ابدأ من واقعك، اختر مسارك، تعلّم، نفّذ، وتعلّم من النتائج.</p><div class="hero-actions"><button id="startBtn" class="primary">ابدأ مسارك</button><span id="progressText">0 مهمة مكتملة</span></div></section>
+<section class="section"><div class="section-head"><div><span class="eyebrow">خارطة البناء</span><h2>المسارات المترابطة</h2></div><input id="search" placeholder="ابحث في المسارات…"></div><div id="tracks" class="tracks"></div></section>
+<section class="section panel"><span class="eyebrow">مساحة العمل</span><h2>مهامي ومشاريعي</h2><div class="workgrid"><div><h3>المهام</h3><div id="tasks"></div><form id="taskForm"><input id="taskInput" required placeholder="أضف مهمة عملية"><button class="primary">إضافة</button></form></div><div><h3>المشاريع</h3><div id="projects"></div><form id="projectForm"><input id="projectInput" required placeholder="اسم مبادرة أو مشروع"><button class="primary">إضافة مشروع</button></form></div></div></section>
+<section class="section note"><h2>ضوابط البنيان</h2><p>النص القرآني محفوظ كما هو، والاستنباط البشري متميز عنه وقابل للمراجعة. هذه الإرشادات مداخل أولية وليست تفسيراً معتمداً أو أحكاماً نهائية. لا يعتمد التطبيق قرارات الذكاء الاصطناعي وحدها، ولا يصنف إيمان الناس أو صلاحهم.</p></section>
+</main>
+<div id="detail" class="modal hidden"><div class="modal-card"><button id="closeDetail" class="close">×</button><div id="detailBody"></div></div></div>
+<div id="profile" class="modal hidden"><div class="modal-card"><button id="closeProfile" class="close">×</button><h2>ملفي ومساري</h2><p>اكتب هدفك الحالي أو قدرتك التي تريد تنميتها.</p><textarea id="profileText" rows="4" placeholder="هدفي الحالي…"></textarea><button id="saveProfile" class="primary">حفظ</button></div></div>
+<footer>البنيان · إصدار تأسيسي 0.1 · البيانات محفوظة على جهازك</footer>
+<script src="app.js"></script>  <script src="quran-map.js"></script>
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script>
+</body></html>

@@ -1,0 +1,17 @@
+{
+  "name": "al-bunyan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Al Bunyan Arabic-first application",
+  "scripts": {
+    "web": "npx http-server www -p 4173",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "org.albunyan.app",
+  "appName": "البنيان",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

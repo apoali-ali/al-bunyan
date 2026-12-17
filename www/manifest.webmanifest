@@ -1,0 +1,11 @@
+{
+  "name": "البنيان",
+  "short_name": "البنيان",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f2eb",
+  "theme_color": "#102d28",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": []
+}
